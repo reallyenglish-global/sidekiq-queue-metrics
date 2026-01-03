@@ -1,0 +1,6 @@
+/.bundle/
+/pkg/
+/Gemfile.lock
+/.idea/
+/.vscode/
+/vendor/
